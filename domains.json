@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "providers": {
+    "shooflive": [
+      "https://shooflive.watch",
+      "https://shooflive.net"
+    ],
+    "moviebox": {
+      "h5Api": "https://h5-api.aoneroom.com",
+      "h5Web": "https://h5.aoneroom.com",
+      "web": "https://moviebox01.com",
+      "mobileApi": "https://apig.inmoviebox.com",
+      "gatewayApi": "https://apigateway.tmctool.com"
+    },
+    "shoofvod": [
+      "https://shoofvod.com"
+    ],
+    "vidiplay": {
+      "referer": "https://vidi-play1.pages.dev",
+      "movies2": "https://vidi-play-data-movies2.pages.dev",
+      "data1": "https://vidi-play-data.pages.dev",
+      "data2": "https://vidi-play-data-2.pages.dev",
+      "data3": "https://vidi-play-data-3.pages.dev",
+      "data4": "https://vidi-play-data-4.pages.dev",
+      "data7": "https://vidi-play-data-7.pages.dev"
+    },
+    "qfilm": {
+      "movies": "https://qfilm.tv",
+      "series": "https://q-drama.com"
+    },
+    "txcima": [
+      "https://1xb.txcima.com",
+      "https://txcima.com",
+      "https://tye.txcima.com"
+    ],
+    "arabfleex": [
+      "https://arabflix.icu",
+      "https://3rbflix.net",
+      "https://arabfleex.live"
+    ],
+    "topcinema": [
+      "https://topcineema.co",
+      "https://topcinemaa.vip",
+      "https://topcinemaa.one"
+    ],
+    "arabseed": [
+      "https://myseed.sbs",
+      "https://m.myseed.tv",
+      "https://arabseed.repair",
+      "https://arabseed.kim",
+      "https://m.asd.ink"
+    ],
+    "esheeeq": [
+      "https://esheeeq.my",
+      "https://esheeeq.com",
+      "https://s.esheaq.onl"
+    ],
+    "krmzy": [
+      "https://krmzy.org",
+      "https://krmzi.org"
+    ],
+    "animewitcher": [
+      "https://animewitcher.com"
+    ],
+    "carateen": [
+      "https://carateen.tv"
+    ],
+    "stardima": [
+      "https://watch.stardima.com.im"
+    ],
+    "dimatoon": [
+      "https://www.dima-toon.com"
+    ],
+    "yacinetv": [
+      "https://def90.ycnapi.com/api",
+      "https://deft.yacinelive.com/api"
+    ],
+    "cinemana": [
+      "https://cinemana.shabakaty.com",
+      "https://cinemana.shabakaty.cc"
+    ],
+    "ceebuzz": [
+      "https://cee.buzz"
+    ]
+  }
+}
