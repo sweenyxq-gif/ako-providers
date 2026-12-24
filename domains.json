@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "providers": {
     "shooflive": [
       "https://shooflive.watch",
@@ -40,6 +40,7 @@
       "https://arabfleex.live"
     ],
     "topcinema": [
+      "https://topcineema.guru",
       "https://topcineema.co",
       "https://topcinemaa.vip",
       "https://topcinemaa.one"
@@ -73,6 +74,7 @@
       "https://www.dima-toon.com"
     ],
     "yacinetv": [
+      "https://deft.ycnapi.com/api",
       "https://def90.ycnapi.com/api",
       "https://deft.yacinelive.com/api"
     ],
