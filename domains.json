@@ -2,6 +2,9 @@
   "version": 1,
   "updatedAt": "2026-12-24",
   "providers": {
+    "akwam": [
+      "https://akwam.ss"
+    ],
     "shooflive": [
       "https://shooflive.watch",
       "https://shooflive.net"
