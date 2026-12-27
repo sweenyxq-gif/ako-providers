@@ -38,8 +38,6 @@
       "https://tye.txcima.com"
     ],
     "arabfleex": [
-      "https://arabflix.icu",
-      "https://3rbflix.net",
       "https://arabfleex.live"
     ],
     "topcinema": [
@@ -78,13 +76,6 @@
     ],
     "yacinetv": [
       "https://deft.ycnapi.com/api"
-    ],
-    "cinemana": [
-      "https://cinemana.shabakaty.com",
-      "https://cinemana.shabakaty.cc"
-    ],
-    "ceebuzz": [
-      "https://cee.buzz"
     ]
   }
 }
