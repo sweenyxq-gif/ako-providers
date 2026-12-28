@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "providers": {
     "akwam": [
       "https://akwam.ss"
     ],
     "shooflive": [
+      "https://shooflive.vip",
       "https://shooflive.watch",
       "https://shooflive.net"
     ],
@@ -29,8 +30,8 @@
       "data7": "https://vidi-play-data-7.pages.dev"
     },
     "qfilm": {
-      "movies": "https://qfilm.tv",
-      "series": "https://q-drama.com"
+      "movies": "https://a.qfilm.tv",
+      "series": "https://w4.q-drama.com"
     },
     "txcima": [
       "https://1xb.txcima.com",
