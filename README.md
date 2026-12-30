@@ -1,6 +1,6 @@
 # AKO Arabic Providers (`أكو عربي`)
 
-![Version](https://img.shields.io/badge/version-v2.5.7-10B981?style=flat-square) ![Providers](https://img.shields.io/badge/providers-18%20Arabic%20Sources-0EA5E9?style=flat-square) ![Platform](https://img.shields.io/badge/platform-Android%20Mobile%20%26%20TV-1F2937?style=flat-square) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/AMsxGSrwu)
+![Version](https://img.shields.io/badge/version-v2.6.0-10B981?style=flat-square) ![Providers](https://img.shields.io/badge/providers-18%20Arabic%20Sources-0EA5E9?style=flat-square) ![Platform](https://img.shields.io/badge/platform-Android%20Mobile%20%26%20TV-1F2937?style=flat-square) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/AMsxGSrwu)
 
 Official **100% on-device** provider repository for **[Ako Arabic (أكو عربي)](https://github.com/sweenyxq-gif/ako-arabic)** — crafted for the community by **Lunatic**.
 
@@ -17,7 +17,7 @@ Every source runs directly on your Android phone or Android TV with **no externa
    ```
 3. Select the Arabic providers you want and start watching or downloading immediately.
 
-> **Updating existing providers:** Open **Extensions → Update Providers** inside Ako Arabic to pull the latest release (`v2.5.7`).
+> **Updating existing providers:** Open **Extensions → Update Providers** inside Ako Arabic to pull the latest release (`v2.6.0`).
 
 ---
 
@@ -32,12 +32,11 @@ Every source runs directly on your Android phone or Android TV with **no externa
 
 ---
 
-## What's New in v2.5.7
+## What's New in v2.6.0
 
-- **New Provider — AnimeZid (`أنمي زد`):** 19 curated anime, Disney, and Spacetoon shelves (60 items/page) with multi-season support and multi-host Direct MP4 + HLS playback & downloads.
-- **StarDima 2026 Redesign:** Updated listings, `?season=N` multi-season support, episode cards, and Direct MP4 + multi-quality HLS servers.
-- **Expanded Multi-Quality & Downloads:** Multi-server 1080p/720p/480p resolution with unique server labels for reliable download refresh & automatic server fallback, plus file-size badges where available.
-- **Full Pagination & Speed Upgrades:** Fixed multi-page pagination across TXCima and DimaToon (unlocking 190+ cartoons & 7,000+ episodes), eliminated ArabFleex cold-start delays, and hardened episode parsing, subtitle detection, and mirror failover across all 18 providers.
+- **41% Smaller Release & ~3× Faster Cold Start:** Streamlined bundle & obfuscation pipeline (`11.2 MB` total across 90 modules, largest module `232 KB`, ~370 ms all-provider sandbox initialization).
+- **Smarter Multi-Tier Caching & Faster Streams:** Direct 1-RPC deterministic KV HTTP caching, single-pass embed unpacker, raced embed resolution preserving high-bitrate 1080p MP4 hosts, and persisted fast paths across ArabFleex, VidiPlay, Akwam, StarDima, AnimeZid, and MovieBox.
+- **Reliability & Anti-Throttle Hardening:** Automatic `429 Retry-After` backoff, non-cacheable tokenized stream endpoints, bounded concurrency crawling on Yacine TV, and awaited KV persistence across ephemeral sandbox workers.
 
 ---
 
