@@ -1,3 +1,3 @@
 // @vega-provider esheeeq
-// @vega-version 2.6.0
+// @vega-version 2.6.1
 exports.catalog=[{title:"مسلسلات تركية • Turkish Series",filter:"series|esheeeq-series|series|landscape",hero:!0,filters:{genre:[{label:"كل المسلسلات • All Series",value:"All Series"},{label:"أحدث الحلقات • Latest Episodes",value:"Latest Episodes"}]}},{title:"أحدث الحلقات • Latest Episodes",filter:"series|esheeeq-latest|latest|"},{title:"أفلام تركية • Turkish Movies",filter:"movie|esheeeq-movies|movies|"}];exports.genres=[{title:"كل المسلسلات • All Series",filter:"series|esheeeq-series|All Series|landscape"},{title:"أحدث الحلقات • Latest Episodes",filter:"series|esheeeq-series|Latest Episodes|landscape"}];
