@@ -1,6 +1,6 @@
 # AKO Arabic Providers (`أكو عربي`)
 
-![Version](https://img.shields.io/badge/version-v2.6.2-10B981?style=flat-square) ![Providers](https://img.shields.io/badge/providers-18%20Arabic%20Sources-0EA5E9?style=flat-square) ![Platform](https://img.shields.io/badge/platform-Android%20Mobile%20%26%20TV-1F2937?style=flat-square) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/AMsxGSrwu)
+![Version](https://img.shields.io/badge/version-v2.6.3-10B981?style=flat-square) ![Providers](https://img.shields.io/badge/providers-18%20Arabic%20Sources-0EA5E9?style=flat-square) ![Platform](https://img.shields.io/badge/platform-Android%20Mobile%20%26%20TV-1F2937?style=flat-square) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/AMsxGSrwu)
 
 Official **100% on-device** provider repository for **[Ako Arabic (أكو عربي)](https://github.com/sweenyxq-gif/ako-arabic)** — crafted for the community by **Lunatic**.
 
@@ -17,7 +17,7 @@ Every source runs directly on your Android phone or Android TV with **no externa
    ```
 3. Select the Arabic providers you want and start watching or downloading immediately.
 
-> **Updating existing providers:** Open **Extensions → Update Providers** inside Ako Arabic to pull the latest release (`v2.6.2`).
+> **Updating existing providers:** Open **Extensions → Update Providers** inside Ako Arabic to pull the latest release (`v2.6.3`).
 
 ---
 
@@ -32,7 +32,7 @@ Every source runs directly on your Android phone or Android TV with **no externa
 
 ---
 
-## What's New in v2.6.2
+## What's New in v2.6.3
 
 - **Episode-List Accuracy & Parent-Series Scoping:** Fixed ShoofVod episode cards hijacking to unrelated nav-menu albums, fixed ShoofLive episode pages mixing unrelated carousel shows into episode lists (now cleanly upgrading to the full parent series), fixed DimaToon breadcrumb series upgrades, and hardened parent-series selectors across Akwam, ArabSeed, TopCinema, Krmzy, Esheeeq, ArabFleex, and AnimeZid.
 - **41% Smaller Release & ~3× Faster Cold Start:** Streamlined bundle & obfuscation pipeline (`11.2 MB` total across 90 modules, largest module `232 KB`, ~370 ms all-provider sandbox initialization).

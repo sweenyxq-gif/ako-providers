@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "providers": {
     "akwam": [
       "https://akwam.ss"
@@ -79,7 +79,7 @@
       "https://www.dima-toon.com"
     ],
     "yacinetv": [
-      "https://deft.ycnapi.com/api"
+      "https://xxx20.ycnapi.com/api"
     ]
   }
 }
